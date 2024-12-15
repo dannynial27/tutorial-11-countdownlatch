@@ -31,3 +31,6 @@ Design and implement a Java program that meets the following requirements:
 
 
 ## Your Output/Result
+
+![image](https://github.com/user-attachments/assets/2d9be683-bc22-409c-8bfa-83bfa0606bee)
+
